@@ -62,3 +62,7 @@ lib/
 types/
   index.ts           shared types
 ```
+
+## License
+
+MIT
